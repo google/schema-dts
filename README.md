@@ -346,6 +346,9 @@ Command line usage:
     Must be compatible with Schema.org, including the Schema.org `DataType`s and
     specifying a top-level `Thing` type.
 
+  - Or specify **`--file`**: A path to a local .nt NTriple file to use instead. If
+    set, `--ontology` is ignored.
+
 - **`--context`**: Defaults to `https://schema.org`, the value or values to be
   used with the `"@context"` property.
 
